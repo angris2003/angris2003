@@ -23,7 +23,7 @@ Group capstone project focused on building a lensless imaging system using a Ras
 
 **Tech:** Python, PyTorch, OpenCV, Raspberry Pi, Picamera2, NumPy, React, FastAPI
 
-**Repositories:** https://github.com/angris2003/Lensless-RPi; https://github.com/angris2003/Capstone
+**Repositories:** https://github.com/angris2003/Capstone; Raspberry Pi capture/reconstruction repo: private group repository
 
 ---
 
